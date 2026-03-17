@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ie.flicks - Business Card</title>
+    <!-- SEO Best Practices -->
+    <meta name="description" content="Digital business card for ie.flicks - Photographer, Media, and Creator">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    <div class="scene" id="scene-container">
+        <div class="card" id="business-card">
+            <!-- Thickness Layers (Multiple stacked faces) -->
+            <div class="card-layer" style="transform: translateZ(-1px);"></div>
+            <div class="card-layer" style="transform: translateZ(-2px);"></div>
+            <div class="card-layer" style="transform: translateZ(-3px);"></div>
+            
+            <!-- BACK FACE -->
+            <div class="card-face card-back">
+                <div class="noise-overlay"></div>
+                <!-- Mirrored back logo -->
+                <div class="logo-large">
+                    <div class="circle"></div>
+                </div>
+                <div class="back-text">ie.flicks</div>
+            </div>
+
+            <!-- FRONT FACE -->
+            <div class="card-face card-front">
+                <div class="noise-overlay"></div>
+                <div class="logo">
+                    <div class="circle"></div>
+                </div>
+                <div class="info">
+                    <h1>ie.flicks</h1>
+                    <p>Photographer / Media</p>
+                </div>
+                <!-- Use isolated links instead of wrapping the whole card, so drag events aren't blocked -->
+                <div class="links">
+                    <a href="https://www.instagram.com/ie.flicks/" target="_blank" rel="noopener noreferrer" class="contact-pill" aria-label="Visit @ie.flicks on Instagram">
+                        <span>@ie.flicks</span>
+                    </a>
+                    <a href="mailto:sam.flicks12@gmail.com" class="contact-pill" aria-label="Email sam.flicks12">
+                        <span>sam.flicks12</span>
+                    </a>
+                </div>
+                <div class="accent-line"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
